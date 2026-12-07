@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:27:21.760772+00:00",
+ "generated_at": "2026-12-07T15:21:04.335364+00:00",
  "clients": {
   "curl": {
    "ua_token": "curl/",
@@ -1357,7 +1357,7 @@
   "node": {
    "ua_token": "node",
    "note": "the UA is literally 'node', no version",
-   "releases_count": 884
+   "releases_count": 886
   },
   "okhttp": {
    "ua_token": "okhttp/",
