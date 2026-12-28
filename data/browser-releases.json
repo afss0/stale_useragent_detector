@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:49:33.035495+00:00",
+ "generated_at": "2026-12-28T13:06:26.695134+00:00",
  "timelines": {
   "Chrome": [
    {
@@ -1716,7 +1716,7 @@
    },
    {
     "version": "27.3",
-    "date": "2026-12-14"
+    "date": "2026-12-21"
    },
    {
     "version": "27.4",
@@ -1865,7 +1865,7 @@
  "current": {
   "chrome_stable": "159.0.8154.113",
   "chrome_ios": "160.0.8195.43",
-  "firefox": "162.0.1",
+  "firefox": "162.0.2",
   "firefox_esr": "153.9.0esr",
   "firefox_esr_lines": {
    "153": "153.9.0esr",
